@@ -1,3 +1,4 @@
+  # Run automatically whenever code is pushed to main
 name: Android Build
 on:
   push:
