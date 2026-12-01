@@ -111,8 +111,6 @@ fun Dock(icon: androidx.compose.ui.graphics.vector.ImageVector, onClick: () -> U
         Icon(icon, null, tint = Color.White)
     }
 }
-private fun Modifier.background(Color.White.copy(alpha = .16f)) = this.then(Modifier.androidxBg())
-private fun Modifier.androidxBg() = androidx.compose.foundation.background(this, Color.White.copy(alpha = .16f))
 
 @Composable
 fun LabeledSlider(label: String, t: GlassTheme, value: Float, range: ClosedFloatingPointRange<Float>, text: String, onChange: (Float) -> Unit) {
